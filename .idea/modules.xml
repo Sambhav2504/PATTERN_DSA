@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/1_TWO_POINTERS/1_TWO_POINTERS.iml" filepath="$PROJECT_DIR$/1_TWO_POINTERS/1_TWO_POINTERS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/2_HashMap_And_Counting/2_HashMap_And_Counting.iml" filepath="$PROJECT_DIR$/2_HashMap_And_Counting/2_HashMap_And_Counting.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ASSOCIATION/ASSOCIATION.iml" filepath="$PROJECT_DIR$/ASSOCIATION/ASSOCIATION.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ENUMS/ENUMS.iml" filepath="$PROJECT_DIR$/ENUMS/ENUMS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ImmutableClass/ImmutableClass.iml" filepath="$PROJECT_DIR$/ImmutableClass/ImmutableClass.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/JAVA_BACKEND.iml" filepath="$PROJECT_DIR$/.idea/JAVA_BACKEND.iml" />
+      <module fileurl="file://$PROJECT_DIR$/NESTED_CLASS/NESTED_CLASS.iml" filepath="$PROJECT_DIR$/NESTED_CLASS/NESTED_CLASS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OBJECTCLASS/OBJECTCLASS.iml" filepath="$PROJECT_DIR$/OBJECTCLASS/OBJECTCLASS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/OOPS/OOPS.iml" filepath="$PROJECT_DIR$/OOPS/OOPS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/PATTERN PRINTING/PATTERN PRINTING.iml" filepath="$PROJECT_DIR$/PATTERN PRINTING/PATTERN PRINTING.iml" />
+    </modules>
+  </component>
+</project>
